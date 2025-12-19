@@ -1,0 +1,84 @@
+[{
+  "_id": {
+    "$oid": "67f3f58642735419a6b0348a"
+  },
+  "title": "Mastering C: Basic To Advance",
+  "description": "C is a procedural programming language initially developed by Dennis Ritchie in the year 1972 at Bell Laboratories of AT&T Labs. It was mainly developed as a system programming language to write the UNIX operating system.C programming is considered as the base for other programming languages, that is why it is known as mother language.\r\nFeatures of C Language:\r\nsimple\r\nMachine Independent or Portable\r\nMid-level programming language\r\nRich Library",
+  "imageUrl": "/uploads/images/image-1744208327418.jpg",
+  "websiteLink": "https://www.tpointtech.com/c-programming-language-tutorial",
+  "authorName": "Dennis Ritchie ",
+  "createdAt": {
+    "$date": "2025-04-07T15:55:50.082Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67f6274efb53681f5b56cfc9"
+  },
+  "title": "Java Basic To Advance",
+  "description": "Java is a programming language and a platform. Java is a high-level, robust, object-oriented and secure programming language.\r\n\r\nJava was developed by Sun Microsystems (which is now a subsidiary of Oracle) in the year 1995. James Gosling is known as the father of Java. Before Java, its name was Oak. Since Oak was already a registered company, so James Gosling and his team changed the name from Oak to Java.\r\n\r\nPlatform: Any hardware or software environment in which a program runs is known as a platform. Since Java has a runtime environment (JRE) and API, it is called a platform.",
+  "imageUrl": "/uploads/images/image-1744185166465.jpg",
+  "websiteLink": "https://www.tpointtech.com/java-tutorial",
+  "authorName": "James Arthur Gosling",
+  "createdAt": {
+    "$date": "2025-04-09T07:52:46.490Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67f629e6fb53681f5b56cfd2"
+  },
+  "title": "Android Development",
+  "description": "Android is an operating system and programming platform developed by Google for mobile phones and other mobile devices, such as tablets. It can run on many different devices from many different manufacturers. Android includes a software development kit (SDK) that helps you write original code and assemble software modules to create apps for Android users. Android also provides a marketplace to distribute apps. All together, Android represents an ecosystem for mobile apps.",
+  "imageUrl": "/uploads/images/image-1744185830302.jpg",
+  "websiteLink": "https://developer.android.com/get-started/overview",
+  "authorName": "Andy Rubin",
+  "createdAt": {
+    "$date": "2025-04-09T08:03:50.315Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67f62ac3fb53681f5b56cfd8"
+  },
+  "title": "Php",
+  "description": "PHP (Hypertext Preprocessor) is a widely-used open-source scripting language that is especially suited for web development. It is primarily used for server-side scripting, allowing you to create dynamic web pages and applications. PHP can be embedded into HTML, making it a versatile tool for building interactive and data-driven websites.PHP was created by Rasmus Lerdorf in 1994 but appeared in the market in 1995. PHP 8.4.5 is the latest version of PHP, which was released on 13 March 2025. Some important points need to be noticed about PHP are as follows:\r\nPHP (Hypertext Preprocessor) is a widely-used open-source scripting language.\r\nIt is primarily used for server-side scripting, allowing you to create dynamic web pages.\r\nPHP can be embedded into HTML, making it a versatile tool.\r\nWhy Learn PHP?\r\nPHP is widely used in web development nowadays. It is simple and easy to learn this language. PHP can develop dynamic websites easily. But, before learning PHP, you must have the basic knowledge of HTML, CSS, and JavaScript. And also learn Ajax, XML, JSON, and jQuery technologies for better implementation of PHP. Here, pointed out some of the major advantages of learning PHP:",
+  "imageUrl": "/uploads/images/1744620647903.jpg",
+  "websiteLink": "https://www.php.net/manual/en/security.intro.php",
+  "authorName": "Rasmus Lerdorfk",
+  "createdAt": {
+    "$date": "2025-04-09T08:07:31.164Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67f62d91fb53681f5b56cfe8"
+  },
+  "title": "Machine Learning",
+  "description": "Machine Learning (ML) is a branch of artificial intelligence (AI) that allows computers to learn and make predictions or decisions without being explicitly programmed for each task. Instead, use data to “train” to understand patterns, make predictions, and improve performance over time.\r\n\r\nIn simpler terms, ML enables computers to automatically improve their performance on a task through experience. Just like humans learn from their experiences, machines learn from the data provided to them.\r\n\r\n",
+  "imageUrl": "/uploads/images/image-1744186769641.png",
+  "websiteLink": "https://www.tpointtech.com/machine-learning",
+  "authorName": "Arthur Samuel",
+  "createdAt": {
+    "$date": "2025-04-09T08:19:29.647Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67f631c6fb53681f5b56cff0"
+  },
+  "title": "Full Stack Development",
+  "description": "Full stack development is the process of developing both the frontend and backend of applications. Any application has a frontend (user-facing) component and a backend (database and logic) component. The frontend contains the user interface and code related to user interactions with the application. The backend contains all the code required for the application to run, including integrations with data systems, communicating with other applications, and processing data.\r\n\r\nSoftware developers require slightly different skills, tools, and software knowledge for frontend and backend development. However, full-stack development combines both disciplines—meaning teams can build applications from start to finish in an integrated and cohesive manner. A full-stack application is a software application that encompasses both frontend and backend in a single code base. \r\n\r\n",
+  "imageUrl": "/uploads/images/image-1744559224086.jpg",
+  "websiteLink": "https://www.tpointtech.com/reactjs-tutorial",
+  "authorName": "Alice ",
+  "createdAt": {
+    "$date": "2025-04-09T08:37:26.431Z"
+  },
+  "__v": 0
+}]
